@@ -1,0 +1,10 @@
+{
+  "name": "HerFit AI",
+  "description": "Personal AI fitness, Pakistani & balanced nutrition, food camera scanner, and gym workout planner.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
